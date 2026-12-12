@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spreek in Actie — A2 → B1 Nederlands Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Top Header -->
+    <header class="mobile-header">
+      <div class="brand-compact">
+        <span class="brand-mark" aria-hidden="true">NL</span>
+        <div>
+          <div class="brand-title">Spreek in Actie</div>
+          <div class="brand-sub">A2 → B1 • H3 Voorbereiding</div>
+        </div>
+      </div>
+      <div class="mobile-header-actions">
+        <button class="icon-btn" id="mobile-voice-btn" title="Steminstellingen" aria-label="Steminstellingen">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        </button>
+        <button class="icon-btn" id="mobile-menu-btn" title="Menu" aria-label="Menu openen">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">NL</div>
+          <div>
+            <div class="brand-title">Spreek in Actie</div>
+            <div class="brand-sub">Nederlands in Actie • A2 → B1</div>
+          </div>
+        </div>
+
+        <div class="sidebar-readiness" id="sidebar-readiness">
+          <div class="readiness-row">
+            <span class="readiness-label">Hoofdstuk 3 klaar</span>
+            <span class="readiness-pct" id="sidebar-readiness-pct">0%</span>
+          </div>
+          <div class="mini-progress-track">
+            <div class="mini-progress-fill" id="sidebar-readiness-bar" style="width: 0%"></div>
+          </div>
+          <div class="readiness-sub">Doel: vlot spreken in de klas</div>
+        </div>
+
+        <nav class="nav-list" aria-label="Hoofdnavigatie">
+          <button class="nav-item active" data-view="dashboard">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Overzicht & Sprint</span>
+          </button>
+          <button class="nav-item" data-view="simulator">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+            <span>Lesvragen A2 → B1</span>
+            <span class="nav-pill">A2/B1</span>
+          </button>
+          <button class="nav-item" data-view="reading">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <span>Leesteksten A2/B1</span>
+          </button>
+          <button class="nav-item" data-view="shadowing">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            <span>Shadowing Studio</span>
+          </button>
+          <button class="nav-item" data-view="drills">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span>Spreekreflex Drills</span>
+          </button>
+          <button class="nav-item" data-view="flashcards">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 10h10"/><path d="M7 14h6"/></svg>
+            <span>Woordenschat SRS</span>
+            <span class="nav-badge" id="nav-due-badge" style="display:none">0</span>
+          </button>
+          <button class="nav-item" data-view="notebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span>Mijn Zinnenboek</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="streak-card" id="sidebar-streak">
+          <span class="streak-flame" aria-hidden="true">🔥</span>
+          <div>
+            <div class="streak-value"><span id="sidebar-streak-count">0</span> dagen reeks</div>
+            <div class="streak-sub"><span id="sidebar-today-min">0</span> min gesproken vandaag</div>
+          </div>
+        </div>
+        <button class="btn btn-secondary btn-full" id="open-voice-settings">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+          <span>Stem & Snelheid</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Mobile Backdrop -->
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="view-container" id="app-view"></div>
+    </main>
+  </div>
+
+  <!-- Voice Settings Modal -->
+  <div class="modal-backdrop" id="voice-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="voice-modal-title">
+      <div class="modal-header">
+        <h2 id="voice-modal-title">Nederlandse Stem & Snelheid</h2>
+        <button class="icon-btn" id="close-voice-modal" aria-label="Sluiten">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-text">Kies de prettigste Nederlandse stem van je browser en stel het spreektempo in voor shadowing en luisteroefeningen.</p>
+
+        <div class="form-group">
+          <label for="voice-select">Nederlandse stem (TTS)</label>
+          <select id="voice-select" class="input"></select>
+          <div class="help-text" id="voice-status-hint"></div>
+        </div>
+
+        <div class="form-group">
+          <label>Spreeksnelheid</label>
+          <div class="segmented-row" id="rate-buttons">
+            <button type="button" class="seg-btn" data-rate="0.75">0.75× Langzaam</button>
+            <button type="button" class="seg-btn" data-rate="0.9">0.9× Duidelijk</button>
+            <button type="button" class="seg-btn" data-rate="1">1.0× Normaal</button>
+            <button type="button" class="seg-btn" data-rate="1.15">1.15× Vlot</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Microfoon & Spraakherkenning</label>
+          <div class="info-box" id="speech-cap-box"></div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="test-voice-btn">🔊 Test stem</button>
+          <button type="button" class="btn btn-primary" id="save-voice-btn">Opslaan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Custom Card Modal -->
+  <div class="modal-backdrop" id="card-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="card-modal-title">
+      <div class="modal-header">
+        <h2 id="card-modal-title">Nieuwe kaart toevoegen</h2>
+        <button class="icon-btn" id="close-card-modal" aria-label="Sluiten">✕</button>
+      </div>
+      <form id="custom-card-form" class="modal-body">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="card-chapter">Hoofdstuk</label>
+            <select id="card-chapter" class="input">
+              <option value="H3">Hoofdstuk 3 — In Nederland</option>
+              <option value="KLAS">Klas-Survival</option>
+              <option value="H1">Hoofdstuk 1 — Identiteit</option>
+              <option value="H2">Hoofdstuk 2 — Voeding & Gezondheid</option>
+              <option value="H4">Hoofdstuk 4 — Reizen</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="card-category">Type</label>
+            <select id="card-category" class="input">
+              <option value="chunk">Spreekchunk</option>
+              <option value="woord">Woord</option>
+              <option value="werkwoord">Werkwoord</option>
+              <option value="voorzetsel">Voorzetsel</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="card-dutch">Nederlands woord of zin *</label>
+          <input id="card-dutch" class="input" type="text" required placeholder="bijv. Het valt me op dat..." />
+        </div>
+
+        <div class="form-group">
+          <label for="card-english">Engelse betekenis *</label>
+          <input id="card-english" class="input" type="text" required placeholder="bijv. What strikes me is that..." />
+        </div>
+
+        <div class="form-group">
+          <label for="card-example">Voorbeeldzin in het Nederlands</label>
+          <input id="card-example" class="input" type="text" placeholder="bijv. Het valt me op dat Nederlanders heel direct zijn." />
+        </div>
+
+        <div class="form-group">
+          <label for="card-tip">Korte tip (optioneel)</label>
+          <input id="card-tip" class="input" type="text" placeholder="bijv. Scheidbaar werkwoord: valt ... op" />
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="cancel-card-modal">Annuleren</button>
+          <button type="submit" class="btn btn-primary">Kaart opslaan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
